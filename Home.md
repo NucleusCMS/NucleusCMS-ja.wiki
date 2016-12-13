@@ -1,3 +1,3 @@
 Welcome to the NucleusCMS-ja wiki!
 
-メモ。雑記。
+Issueを立てるほどでもないメモ。雑記。
